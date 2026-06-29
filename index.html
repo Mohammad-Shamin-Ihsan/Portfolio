@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Shamin Ihsan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+            /*CSS for Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .skill-card {
+            background-color: var(--nav-bg);
+            border: 2px solid var(--accent-color);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--text-color);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Fixed Nav Bar -->
+    <div id="nav-bar"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <!-- Text and info area is on the left -->
+                <div class="hero-text">
+                    <h1>Hi, I'm <br>
+                        <span id="name-type" class="typing-text"></span><span class="cursor">|</span>
+                    </h1>
+                    <h2>
+                        <span id="role-type" class="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <!-- You can add more information here later -->
+                </div>
+
+                <!-- Image is on the right -->
+                <div class="hero-image">
+                    <!-- Replace the src with your actual image path -->
+                    <img src="pic4.png" alt="Ihsan">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <div class="section-container">
+                <h2>About Me</h2>
+                <p>
+                    I'm a final year student studying Computer Science in 
+                    <a href="https://www.bracu.ac.bd/" target="_blank" rel="noopener noreferrer">Brac University</a>. 
+                    I have a deep passion for building scalable, intelligent systems. My technical foundation spans full-stack web development using the MERN stack and Next.js, alongside hands-on experience in autonomous robotics and hardware integration using Arduino and ESP32. 
+                </p>
+                <p>
+                    Whether I'm fine-tuning AI productivity tools, wrestling with sensor logic for my latest robotics project, or collaborating on research, I'm always hunting for the next complex puzzle to solve. Besides these interests, I'm also learning Mandarin Chinese, rocking a yellow belt in karate, and balancing it all out by tearing through a classic novel, catching the latest flick, or hunting down the perfect burger.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="section-container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">MERN Stack</div>
+                <div class="skill-card">Next.js</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">C / C++</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">Arduino / ESP32</div>
+                <div class="skill-card">Git & GitHub</div>
+                <div class="skill-card">Robotics</div>
+                <div class="skill-card">Machine Learning</div>
+                <div class="skill-card">Data Structures & Algorithms</div>
+                <div class="skill-card">Ubuntu</div>
+                <div class="skill-card">Computer Vision</div>
+                <div class="skill-card">Chinese</div>
+                <div class="skill-card">SQL</div>
+                <div class="skill-card">Latex (Overleaf)</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Placeholders for navbar, socials and footers -->
+
+    <div id="nav-bar"></div>
+    <div id="socials-placeholder"></div>
+    <div id="footer-root"></div>
+
+    <script type="module">
+        import { initNav, initSocials, initFooter } from './components.js';
+
+        // Initialize all components uniformly
+        initNav();
+        initSocials();
+        initFooter();
+    </script>
+    <!-- script.js handles the typing animation for the Hero section -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
