@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Mohammad Shamin Ihsan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <section class="research-section">
+            <h1>Projects</h1>
+            
+            <div class="cards-container">
+       
+                <div class="card">
+                    <h2>Event Management System</h2>
+                    <p>A comprehensive web application built using php. Includes robust user authentication, dynamic event catalogs, a registration feature, and secure payment processing integration.</p>
+                    
+                    <div class="button-group">
+                        <!-- Link directly to the GitHub repository -->
+                        <a href="https://github.com/Mohammad-Shamin-Ihsan/Event-Management-Project" target="_blank" class="read-btn">
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h2>3D-180-maze-game</h2>
+                    <p>A multi layered maze game developed using OpenGL and python. Features include 3D rendering, collision detection, and a scoring system that tracks player performance across multiple levels.</p>
+                    
+                    <div class="button-group">
+                        <a href="https://github.com/Mohammad-Shamin-Ihsan/3D-180-maze-game" target="_blank" class="read-btn">
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+             
+                <div class="card">
+                    <h2>fresherlink</h2>
+                    <p>A web application designed to connect fresh graduates with potential employers. Built using the MERN stack, it features user authentication, profile management, job listings, and a messaging system for seamless communication between candidates and recruiters.
+                    </p>
+                    
+                    <div class="button-group">
+                        <a href="https://github.com/Mohammad-Shamin-Ihsan/fresherlink" target="_blank" class="read-btn">
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="nav-bar"></div>
+    <div id="socials-placeholder"></div>
+    <div id="footer-root"></div>
+
+    <script type="module">
+        import { initNav, initSocials, initFooter } from './components.js';
+
+        initNav();
+        initSocials();
+        initFooter();
+    </script>
+    
+</body>
+</html>
