@@ -360,6 +360,102 @@ footer {
 }
 
 
+/* Fortune */
+/* Fortune box */
+.fortune-flex{
+    display:flex;
+    justify-content:center;
+}
 
+.fortune{
+    width:700px;
+    max-width:80%;
+    padding:30px;
 
+    background:rgb(238, 240, 115);
+    border: 2px solid #000000;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,1);
+}
+.fortune p{
+    font-size:1 rem;
+    text-align:center;
+    font-weight:bold;
+    color:#000000;
+}
+
+/* Button rows */
+.button-row{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    
+    width:100%;
+    max-width:1000px;
+
+    margin:15px auto 0;
+}
+
+/* Pull the first row upward so it sits beside the fortune box */
+.top-row{
+    margin-top:-60px;   /* Adjust this value to match your box height */
+}
+
+/* Buttons */
+.button-row button{
+    width:40px;
+    height:40px;
+
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#blue{
+    background:#4a90e2;
+}
+
+#green{
+    background:#4CAF50;
+}
+
+#orange{
+    background:#e48b04c2;
+}
+
+#purple{
+    background:#9C27B0;
+}
+
+.theme-blue{
+    background:#d6ecff;
+    color:#003366;
+    border-left-color:#4a90e2;
+    font-size:18px;
+    font-family:Georgia, serif;
+}
+
+.theme-green{
+    background:#dff7df;
+    color:#145214;
+    border-left-color:#4CAF50;
+    font-size:20px;
+    font-family:Verdana, sans-serif;
+}
+
+.theme-orange{
+    background:#fff4d6;
+    color:#7a4a00;
+    border-left-color:#f39c12;
+    font-size:19px;
+    font-family:'Trebuchet MS', sans-serif;
+}
+
+.theme-purple{
+    background:#f3e8ff;
+    color:#4b006e;
+    border-left-color:#9b59b6;
+    font-size:21px;
+    font-family:'Courier New', monospace;
+}
 

@@ -43,6 +43,7 @@ const socialsHTML = `
 
 const footerHTML = `
   <footer id="page-info">
+  <hr>
     <p>&copy; 2026 Mohammad Shamin Ihsan. All rights reserved.</p>
     <div id="dynamic-details"></div>
   </footer>
