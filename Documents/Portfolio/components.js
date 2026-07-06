@@ -14,6 +14,7 @@ const navHTML = `
                     <div class="dropdown-content">
                         <a href="edu.html">Education</a>                      
                         <a href="hobby.html">Hobbies</a>
+                        <a href="stopwatch.html">Stopwatch</a>
                     </div>
                 </li>
             </ul>
