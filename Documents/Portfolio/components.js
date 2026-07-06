@@ -15,6 +15,7 @@ const navHTML = `
                         <a href="edu.html">Education</a>                      
                         <a href="hobby.html">Hobbies</a>
                         <a href="stopwatch.html">Stopwatch</a>
+                        <a href="todo.html">To-Do List</a>
                     </div>
                 </li>
             </ul>

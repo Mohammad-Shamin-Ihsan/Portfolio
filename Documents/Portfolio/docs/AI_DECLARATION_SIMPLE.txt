@@ -1,0 +1,74 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Mohammad Shamin Ihsan
+Student ID: 23101156
+Assignment: 2
+Date: 6/7/2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[✓] ChatGPT
+[ ] GitHub Copilot
+[✓] Google Gemini
+[ ] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[✓] Learning/understanding concepts
+[✓] Debugging my code
+[✓] Generating code snippets
+[ ] Writing text content
+[✓] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+I used Google Gemini as a collaborative coding assistant and tutor.
+Specifically, I used it to:
+
+Understand core JavaScript concepts like DOM manipulation,
+timing functions (setInterval), and LocalStorage.
+
+Troubleshoot bugs and refine the logic for sorting the
+To-Do list tasks dynamically.
+
+Brainstorm and implement the CSS structure for the responsive
+cards, navigation, and tabular designs to ensure consistency
+across the portfolio.
+
+Structure the HTML/CSS/JS code to be clean, modular, and
+well-commented.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: todo.html Section: localStorage logic & sorting
+File: stopwatch.html Section: Timer increment & UI logic
+File: index.html Section: fortune teller
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: _______________________
+Date: ___________________________
+
+============================================================
+Save as: docs/AI_Declaration.txt
+============================================================
