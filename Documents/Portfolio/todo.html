@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do List | PKM Tasfique Tanveer</title>
+    <title>To-Do List | Ihsan</title>
     <link rel="stylesheet" href="style.css">
     <style>
         .todo-wrapper {
@@ -153,14 +153,13 @@
             taskList.innerHTML = "";
             const tasks = JSON.parse(localStorage.getItem('tasks') || '[]');
             
-            // Sort: undone (completed: false/0) before completed (completed: true/1)
             tasks.sort((a, b) => a.completed - b.completed);
             
             tasks.forEach(renderTask);
         }
     </script>
     </script>
-        <div id="nav-bar"></div>
+    <div id="nav-bar"></div>
     <div id="socials-placeholder"></div>
     <div id="footer-root"></div>
 
