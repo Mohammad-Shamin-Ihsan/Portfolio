@@ -3,118 +3,294 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammad Shamin Ihsan | Portfolio</title>
+    <title>Mohammad Shamin Ihsan | AI/ML &amp; Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Mohammad Shamin Ihsan, a Computer Science student at BRAC University working on multimodal deep learning for medical diagnosis, local LLM tools and full-stack web apps.">
+    <meta name="author" content="Mohammad Shamin Ihsan">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohammad Shamin Ihsan | AI/ML & Full-Stack Developer">
+    <meta property="og:description" content="Multimodal deep learning research, local LLM tools and full-stack web apps.">
+    <meta property="og:url" content="https://mohammad-shamin-ihsan.github.io/Portfolio/">
+    <meta property="og:image" content="https://mohammad-shamin-ihsan.github.io/Portfolio/pic4.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+    </script>
     <link rel="stylesheet" href="style.css">
-    
-    <style>
-            /*CSS for Skills Grid */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        .skill-card {
-            background-color: var(--nav-bg);
-            border: 2px solid var(--accent-color);
-            padding: 1.5rem;
-            border-radius: 12px;
-            text-align: center;
-            font-weight: 600;
-            color: var(--text-color);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-        }
-    </style>
-
 </head>
 <body>
-
-    <!-- Fixed Nav Bar -->
+    <a class="skip-link" href="#about">Skip to content</a>
     <div id="nav-bar"></div>
 
     <main>
-        <!-- Hero Section -->
+        <!-- ===== Hero ===== -->
         <section id="hero">
             <div class="hero-content">
-                <!-- Text and info area is on the left -->
                 <div class="hero-text">
                     <h1>Hi, I'm <br>
-                        <span id="name-type" class="typing-text"></span><span class="cursor">|</span>
+                        <span id="name-type" class="typing-text">Mohammad Shamin Ihsan</span><span class="cursor" aria-hidden="true">|</span>
                     </h1>
-                    <h2>
-                        <span id="role-type" class="typing-text"></span><span class="cursor">|</span>
+                    <h2 class="role-line">
+                        <span id="role-type" class="typing-text"></span><span class="cursor" aria-hidden="true">|</span>
                     </h2>
-                    <!-- You can add more information here later -->
+                    <p class="hero-tagline">I build interpretable AI for healthcare, privacy-first local LLM tools and full-stack web apps.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="assets/Mohammad_Shamin_Ihsan_CV.pdf" class="btn btn-outline" download>Download CV</a>
+                        <button type="button" class="btn btn-ghost" data-open-contact>Contact Me</button>
+                    </div>
                 </div>
 
-                <!-- Image is on the right -->
                 <div class="hero-image">
-                    <!-- Replace the src with your actual image path -->
-                    <img src="pic4.png" alt="Ihsan">
+                    <img src="pic4.png" alt="Portrait of Mohammad Shamin Ihsan" width="320" height="360">
                 </div>
             </div>
         </section>
 
-        <!-- About Me Section -->
-        <section id="about">
+        <!-- ===== About ===== -->
+        <section id="about" class="section">
             <div class="section-container">
                 <h2>About Me</h2>
                 <p>
-                    I'm a final year student studying Computer Science in 
-                    <a href="https://www.bracu.ac.bd/" target="_blank" rel="noopener noreferrer">Brac University</a>. 
-                    I have a deep passion for building scalable, intelligent systems. My technical foundation spans full-stack web development using the MERN stack and Next.js, alongside hands-on experience in autonomous robotics and hardware integration using Arduino and ESP32. 
+                    I'm a final-year Computer Science student at
+                    <a href="https://www.bracu.ac.bd/" target="_blank" rel="noopener noreferrer">BRAC University</a>.
+                    My thesis is a multimodal deep learning model that combines chest X-rays, ECGs and blood labs
+                    to detect thoracic diseases, with explainable AI so clinicians can see <em>why</em> it made a prediction.
+                    Alongside research, I build full-stack apps with FastAPI, the MERN stack and Next.js, privacy-first tools on local LLMs,
+                    and robots with Arduino and ESP32.
                 </p>
                 <p>
-                    Whether I'm fine-tuning AI productivity tools, wrestling with sensor logic for my latest robotics project, or collaborating on research, I'm always hunting for the next complex puzzle to solve. Besides these interests, I'm also learning Mandarin Chinese, rocking a yellow belt in karate, and balancing it all out by tearing through a classic novel, catching the latest flick, or hunting down the perfect burger.
+                    Outside code, I'm learning Mandarin Chinese, training in karate (yellow belt), and working through classic novels,
+                    new films and the search for the perfect burger.
                 </p>
             </div>
         </section>
-        
-        <!-- Skills Section -->
-        <section id="skills" class="section-container">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">MERN Stack</div>
-                <div class="skill-card">Next.js</div>
-                <div class="skill-card">Python</div>
-                <div class="skill-card">C / C++</div>
-                <div class="skill-card">Java</div>
-                <div class="skill-card">Arduino / ESP32</div>
-                <div class="skill-card">Git & GitHub</div>
-                <div class="skill-card">Robotics</div>
-                <div class="skill-card">Machine Learning</div>
-                <div class="skill-card">Data Structures & Algorithms</div>
-                <div class="skill-card">Ubuntu</div>
-                <div class="skill-card">Computer Vision</div>
-                <div class="skill-card">Chinese</div>
-                <div class="skill-card">SQL</div>
-                <div class="skill-card">Latex (Overleaf)</div>
+
+        <!-- ===== Projects ===== -->
+        <section id="projects" class="section">
+            <div class="section-container">
+                <h2>Projects</h2>
+
+                <div class="projects-grid">
+
+                    <article class="project-card featured">
+                        <div class="project-head">
+                            <span class="project-kind">AI · Local LLM · Security</span>
+                            <span class="badge">Featured</span>
+                        </div>
+                        <h3>Local AI Security Log Analyzer</h3>
+                        <p>A web app that analyzes server and security logs with a locally hosted Qwen3 model, so no log data leaves the machine. It streams large files through the model in bounded chunks, saves each result to SQLite so a crash doesn't lose progress, and merges related evidence across the whole file into one report.</p>
+                        <ul class="tags">
+                            <li>Python</li><li>FastAPI</li><li>Ollama</li><li>Qwen3</li><li>SQLite</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/Local-AI-Security_Analyzer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card featured">
+                        <div class="project-head">
+                            <span class="project-kind">AI · RAG</span>
+                            <span class="badge">Featured</span>
+                        </div>
+                        <h3>AI Research Paper Assistant</h3>
+                        <p>A fully local retrieval-augmented generation (RAG) assistant for asking questions about research papers. It extracts and chunks PDFs, embeds them into ChromaDB, and answers with Qwen3, citing the source file and page number for every answer. It runs at zero API cost and keeps papers private.</p>
+                        <ul class="tags">
+                            <li>Python</li><li>RAG</li><li>ChromaDB</li><li>PyMuPDF</li><li>Ollama</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/AI-Research-Assistant" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-head">
+                            <span class="project-kind">Full-Stack · Marketplace</span>
+                        </div>
+                        <h3>Rentora</h3>
+                        <p>A rent-and-borrow marketplace with an "import on demand" service: customers request items the platform doesn't stock, and admins track each request from purchase to arrival. It also has booking overlap prevention, PDF invoices, automatic late fees, a seller dashboard and demand analytics.</p>
+                        <ul class="tags">
+                            <li>FastAPI</li><li>Angular</li><li>PostgreSQL</li><li>Tailwind</li><li>Docker</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/Rentora" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-head">
+                            <span class="project-kind">Full-Stack · MVP</span>
+                        </div>
+                        <h3>TutorHub UAE</h3>
+                        <p>A tutoring marketplace MVP for the Dubai market. Tutors sign up through a 4-step onboarding wizard, and JWT-based approval lets an admin vet and publish them from a dashboard without engineering help.</p>
+                        <ul class="tags">
+                            <li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>JavaScript</li><li>Tailwind</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/Tutoring-Hub" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-head">
+                            <span class="project-kind">Full-Stack · MERN</span>
+                        </div>
+                        <h3>FresherLink</h3>
+                        <p>A job platform connecting fresh graduates with employers. It has authentication, candidate and recruiter profiles, job listings, and in-app messaging between candidates and recruiters.</p>
+                        <ul class="tags">
+                            <li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/fresherlink_personal" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-head">
+                            <span class="project-kind">Backend · Real-time</span>
+                        </div>
+                        <h3>Chat Application</h3>
+                        <p>A multi-user chat app with secure sign-up and login (bcrypt and JWT in cookies), validated input, file uploads and server-rendered views, structured into routers, controllers and middleware.</p>
+                        <ul class="tags">
+                            <li>Node.js</li><li>Express</li><li>MongoDB</li><li>EJS</li><li>JWT</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/chat-application" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-head">
+                            <span class="project-kind">Graphics · Game</span>
+                        </div>
+                        <h3>3D 180 Maze Game</h3>
+                        <p>A multi-level 3D maze game written from scratch with OpenGL in Python, with 3D rendering, collision detection and a score system that tracks the player's performance across levels.</p>
+                        <ul class="tags">
+                            <li>Python</li><li>OpenGL</li><li>3D Graphics</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/3D-180-maze-game" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-head">
+                            <span class="project-kind">Systems · Networking</span>
+                        </div>
+                        <h3>From TCP to HTTP</h3>
+                        <p>An HTTP/1.1 implementation built from raw TCP in Go, without the <code>net/http</code> package, to learn how the web works underneath. It streams bytes into lines and parses requests concurrently with goroutines and channels.</p>
+                        <ul class="tags">
+                            <li>Go</li><li>TCP</li><li>Goroutines</li><li>Channels</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="https://github.com/Mohammad-Shamin-Ihsan/From-TCP-to-HTTP" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Skills ===== -->
+        <section id="skills" class="section">
+            <div class="section-container">
+                <h2>Skills</h2>
+                <div class="skills-groups">
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <ul class="tags">
+                            <li>Python</li><li>JavaScript</li><li>TypeScript</li><li>C / C++</li><li>Java</li><li>Go</li><li>SQL</li><li>PHP</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>AI / ML</h3>
+                        <ul class="tags">
+                            <li>PyTorch</li><li>Multimodal Learning</li><li>Explainable AI</li><li>Computer Vision</li><li>RAG</li><li>Ollama / Local LLMs</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Web &amp; Backend</h3>
+                        <ul class="tags">
+                            <li>FastAPI</li><li>MERN Stack</li><li>Next.js</li><li>Angular</li><li>PostgreSQL</li><li>MongoDB</li><li>Tailwind CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Hardware &amp; Tools</h3>
+                        <ul class="tags">
+                            <li>Arduino</li><li>ESP32</li><li>Robotics</li><li>Git &amp; GitHub</li><li>Docker</li><li>Linux (Ubuntu)</li><li>LaTeX</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Research ===== -->
+        <section id="research" class="section">
+            <div class="section-container">
+                <h2>Research</h2>
+                <article class="research-card">
+                    <div class="project-head">
+                        <span class="project-kind">Undergraduate Thesis · BRAC University · In progress</span>
+                    </div>
+                    <h3>A Robust Attention-Based Multimodal Fusion Model with XAI for Thoracic Disease Detection</h3>
+                    <p>
+                        Thoracic diseases such as pneumonia, tuberculosis, lung cancer and pleural effusion are leading causes of illness worldwide,
+                        and diagnosis often depends on doctors reading several sources of data by hand. Our model fuses
+                        <strong>chest X-rays, ECG signals and blood lab results</strong> from the Symile-MIMIC dataset using
+                        an attention-based architecture that is <strong>robust to missing modalities</strong>.
+                        Explainable AI (attention-weight visualization) shows clinicians why the model made each prediction.
+                    </p>
+                    <ul class="tags">
+                        <li>PyTorch</li><li>Multimodal Fusion</li><li>Attention</li><li>Contrastive Learning</li><li>XAI</li><li>Medical Imaging</li>
+                    </ul>
+                    <div class="card-actions">
+                        <a href="assets/thoracic-xai-thesis-report.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Read the Report (PDF)</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== CV ===== -->
+        <section id="cv" class="section">
+            <div class="section-container">
+                <div class="cv-header">
+                    <h2>Curriculum Vitae</h2>
+                    <a href="assets/Mohammad_Shamin_Ihsan_CV.pdf" class="btn btn-primary btn-sm" download>Download PDF</a>
+                </div>
+                <div class="cv-frame">
+                    <object data="assets/Mohammad_Shamin_Ihsan_CV.pdf#view=FitH" type="application/pdf" aria-label="CV of Mohammad Shamin Ihsan">
+                        <p class="cv-fallback">
+                            Your browser can't display the PDF here.
+                            <a href="assets/Mohammad_Shamin_Ihsan_CV.pdf" target="_blank" rel="noopener noreferrer">Open the CV in a new tab</a>.
+                        </p>
+                    </object>
+                </div>
             </div>
         </section>
     </main>
 
-    <!-- Placeholders for navbar, socials and footers -->
-
-    <div id="nav-bar"></div>
     <div id="socials-placeholder"></div>
     <div id="footer-root"></div>
 
     <script type="module">
         import { initNav, initSocials, initFooter } from './components.js';
-
-        // Initialize all components uniformly
         initNav();
         initSocials();
         initFooter();
+
+        // On load with a #hash (e.g. from the old projects/research pages), scroll to the
+        // section after the page is fully built so it lands in the right place
+        if (location.hash) {
+            history.scrollRestoration = 'manual';
+            const jump = () => document.querySelector(location.hash)?.scrollIntoView({ behavior: 'instant' });
+            const settle = () => { jump(); setTimeout(jump, 150); };
+            if (document.readyState === 'complete') settle();
+            else window.addEventListener('load', settle);
+        }
     </script>
-    <!-- script.js handles the typing animation for the Hero section -->
     <script src="script.js"></script>
-    
 </body>
 </html>
