@@ -12,6 +12,7 @@
     --shadow: 0 6px 18px rgba(40, 54, 24, 0.12);
     --nav-h: 64px;
     --radius: 14px;
+    --gutter: max(1.25rem, 4vw); /* side spacing; scales with the screen */
 }
 
 [data-theme="dark"] {
@@ -118,9 +119,8 @@ header {
 
 nav {
     height: 100%;
-    max-width: 1200px;
     margin: 0 auto;
-    padding: 0 2rem;
+    padding: 0 var(--gutter);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -229,10 +229,9 @@ nav {
 /* =========================================================
    Sections
    ========================================================= */
-.section { padding: 4rem 2rem; }
+.section { padding: 4rem var(--gutter); }
 
 .section-container {
-    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -245,14 +244,13 @@ nav {
 .section-container > p {
     font-size: 1.08rem;
     margin-bottom: 1rem;
-    max-width: 75ch;
 }
 
 /* =========================================================
    Hero (compact so Hero + About fit one screen)
    ========================================================= */
 #hero {
-    padding: calc(var(--nav-h) + 1.25rem) 2rem 0.5rem;
+    padding: calc(var(--nav-h) + 1.25rem) var(--gutter) 0.5rem;
     overflow-x: hidden; /* photo slides in from off-screen without causing a scrollbar */
 }
 
@@ -260,7 +258,6 @@ nav {
     display: grid;
     grid-template-columns: 1.4fr 0.6fr;
     gap: 3rem;
-    max-width: 1200px;
     margin: 0 auto;
     align-items: center;
 }
@@ -310,7 +307,7 @@ nav {
 
 #about { padding-top: 0.75rem; }
 #about h2 { margin-bottom: 0.6rem; }
-#about p { max-width: 100ch; font-size: 1.05rem; margin-bottom: 0.7rem; }
+#about p { max-width: none; font-size: 1.05rem; margin-bottom: 0.7rem; }
 #about p a { font-weight: 600; }
 
 /* =========================================================
@@ -378,7 +375,6 @@ nav {
 
 .card-actions { margin-top: auto; display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
-.research-card { max-width: 900px; }
 .research-card h3 { font-size: 1.5rem; }
 
 /* Tags (used for projects, skills and research) */
@@ -515,19 +511,22 @@ nav {
 .floating-socials {
     position: fixed;
     bottom: 32px;
-    left: 24px;
+    left: 10px;
     z-index: 900;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 18px;
-    padding: 18px 12px;
+    gap: 16px;
+    padding: 14px 10px;
     border-radius: 50px;
     background: #111;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 .floating-socials a {
     display: flex;
+}
+.floating-socials svg { width: 20px; height: 20px; }
+.floating-socials a {
     color: #fff;
     transition: transform 0.2s ease, color 0.2s ease;
 }
@@ -585,7 +584,7 @@ footer {
     #hero { padding: calc(var(--nav-h) + 1.5rem) 1.25rem 0.5rem; }
     #about { padding-top: 0.75rem; }
 #about h2 { margin-bottom: 0.6rem; }
-#about p { max-width: 100ch; font-size: 1.05rem; margin-bottom: 0.7rem; }
+#about p { max-width: none; font-size: 1.05rem; margin-bottom: 0.7rem; }
 
     .hero-content {
         grid-template-columns: 1fr;
