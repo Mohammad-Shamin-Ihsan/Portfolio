@@ -19,6 +19,8 @@
     <script>
         document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
     </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="pic4.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -111,12 +113,12 @@
 
                     <article class="project-card">
                         <div class="project-head">
-                            <span class="project-kind">Full-Stack · Marketplace</span>
+                            <span class="project-kind">Full-Stack · AI · Marketplace</span>
                         </div>
                         <h3>Rentora</h3>
-                        <p>A rent-and-borrow marketplace with an "import on demand" service: customers request items the platform doesn't stock, and admins track each request from purchase to arrival. It also has booking overlap prevention, PDF invoices, automatic late fees, a seller dashboard and demand analytics.</p>
+                        <p>An AI-powered rental marketplace with five user roles and 12 API modules covering bookings, reviews, import-on-demand logistics and warehouse operations. A tool-calling chatbot runs on a local Qwen3 model for natural-language product search and comparison. Its Celery and Redis task queue recovers from worker crashes without losing tasks.</p>
                         <ul class="tags">
-                            <li>FastAPI</li><li>Angular</li><li>PostgreSQL</li><li>Tailwind</li><li>Docker</li>
+                            <li>FastAPI</li><li>Angular</li><li>PostgreSQL</li><li>Celery</li><li>Redis</li><li>Ollama</li><li>JWT</li>
                         </ul>
                         <div class="card-actions">
                             <a href="https://github.com/Mohammad-Shamin-Ihsan/Rentora" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Code</a>
@@ -211,19 +213,19 @@
                     <div class="skill-group">
                         <h3>AI / ML</h3>
                         <ul class="tags">
-                            <li>PyTorch</li><li>Multimodal Learning</li><li>Explainable AI</li><li>Computer Vision</li><li>RAG</li><li>Ollama / Local LLMs</li>
+                            <li>PyTorch</li><li>OpenCV</li><li>Multimodal Learning</li><li>Explainable AI</li><li>Computer Vision</li><li>RAG</li><li>Ollama / Local LLMs</li>
                         </ul>
                     </div>
                     <div class="skill-group">
                         <h3>Web &amp; Backend</h3>
                         <ul class="tags">
-                            <li>FastAPI</li><li>MERN Stack</li><li>Next.js</li><li>Angular</li><li>PostgreSQL</li><li>MongoDB</li><li>Tailwind CSS</li>
+                            <li>FastAPI</li><li>MERN Stack</li><li>Next.js</li><li>Angular</li><li>PostgreSQL</li><li>MongoDB</li><li>Celery &amp; Redis</li><li>Tailwind CSS</li>
                         </ul>
                     </div>
                     <div class="skill-group">
                         <h3>Hardware &amp; Tools</h3>
                         <ul class="tags">
-                            <li>Arduino</li><li>ESP32</li><li>Robotics</li><li>Git &amp; GitHub</li><li>Docker</li><li>Linux (Ubuntu)</li><li>LaTeX</li>
+                            <li>Arduino</li><li>ESP32</li><li>Robotics</li><li>Git &amp; GitHub</li><li>Docker</li><li>Linux (Ubuntu)</li><li>Blender</li><li>LaTeX</li>
                         </ul>
                     </div>
                 </div>
@@ -240,12 +242,18 @@
                     </div>
                     <h3>A Robust Attention-Based Multimodal Fusion Model with XAI for Thoracic Disease Detection</h3>
                     <p>
-                        Thoracic diseases such as pneumonia, tuberculosis, lung cancer and pleural effusion are leading causes of illness worldwide,
-                        and diagnosis often depends on doctors reading several sources of data by hand. Our model fuses
-                        <strong>chest X-rays, ECG signals and blood lab results</strong> from the Symile-MIMIC dataset using
-                        an attention-based architecture that is <strong>robust to missing modalities</strong>.
-                        Explainable AI (attention-weight visualization) shows clinicians why the model made each prediction.
+                        A tri-modal deep learning framework that classifies five thoracic disease targets by fusing
+                        <strong>chest X-rays, ECG signals and blood lab results</strong> from Symile-MIMIC
+                        (10,000 training, 750 validation and 464 test admissions). Unimodal and fusion models are benchmarked against the
+                        XEB-FuseNet baseline, and explainable AI shows clinicians why the model made each prediction.
                     </p>
+                    <div class="metrics">
+                        <div class="metric"><strong>0.829</strong><span>macro-AUROC</span></div>
+                        <div class="metric"><strong>0.894</strong><span>macro-F1</span></div>
+                        <div class="metric"><strong>3</strong><span>modalities fused</span></div>
+                    </div>
+                    <p class="metric-note">Preliminary results from a frozen-encoder tri-modal model.
+                        Supervisor: Dr. Amitabha Chakrabarty · Co-supervisor: Md. Saiful Bari Siddiqui.</p>
                     <ul class="tags">
                         <li>PyTorch</li><li>Multimodal Fusion</li><li>Attention</li><li>Contrastive Learning</li><li>XAI</li><li>Medical Imaging</li>
                     </ul>
