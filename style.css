@@ -36,6 +36,9 @@ html {
     scroll-padding-top: calc(var(--nav-h) + 8px); /* anchors land below the fixed nav */
 }
 
+/* Base size scales with screen width: ~17px on laptops, ~20px on 1080p, up to 22px */
+html { font-size: clamp(16px, 0.6vw + 9px, 22px); }
+
 body {
     font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
     background-color: var(--bg-color);
@@ -249,8 +252,22 @@ nav {
 /* =========================================================
    Hero (compact so Hero + About fit one screen)
    ========================================================= */
+/* Hero + About share the first screen; the rest appears on scroll */
+.intro-screen {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+}
+.intro-screen #hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+.intro-screen .hero-content { width: 100%; }
+
 #hero {
-    padding: calc(var(--nav-h) + 1.25rem) var(--gutter) 0.5rem;
+    padding: calc(var(--nav-h) + 1.5rem) var(--gutter) 1rem;
     overflow-x: hidden; /* photo slides in from off-screen without causing a scrollbar */
 }
 
@@ -263,21 +280,21 @@ nav {
 }
 
 .hero-text h1 {
-    font-size: clamp(2rem, 4.2vw, 3rem);
+    font-size: clamp(2.2rem, 4vw, 4.2rem);
     line-height: 1.15;
     margin-bottom: 0.4rem;
     min-height: 2.3em; /* reserve 2 lines so the layout doesn't jump while typing */
 }
 
 .role-line {
-    font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+    font-size: clamp(1.3rem, 2vw, 2.1rem);
     font-weight: 500;
     color: var(--accent-color);
     min-height: 1.6em;
 }
 
 .hero-tagline {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     max-width: 52ch;
     margin: 0.5rem 0 1.1rem;
 }
@@ -295,7 +312,7 @@ nav {
 .hero-image img {
     display: block;
     width: 100%;
-    max-width: 240px;
+    max-width: clamp(240px, 21vw, 440px);
     height: auto;
     margin: 0 auto;
     animation: slideInFromRight 1s ease-out 1;
@@ -305,9 +322,9 @@ nav {
     100% { transform: translateX(0); opacity: 1; }
 }
 
-#about { padding-top: 0.75rem; }
+#about { padding-top: 0.75rem; padding-bottom: 1.5rem; }
 #about h2 { margin-bottom: 0.6rem; }
-#about p { max-width: none; font-size: 1.05rem; margin-bottom: 0.7rem; }
+#about p { max-width: none; font-size: 1.15rem; margin-bottom: 0.7rem; }
 #about p a { font-weight: 600; }
 
 /* =========================================================
@@ -584,7 +601,7 @@ footer {
     #hero { padding: calc(var(--nav-h) + 1.5rem) 1.25rem 0.5rem; }
     #about { padding-top: 0.75rem; }
 #about h2 { margin-bottom: 0.6rem; }
-#about p { max-width: none; font-size: 1.05rem; margin-bottom: 0.7rem; }
+#about p { max-width: none; font-size: 1.15rem; margin-bottom: 0.7rem; }
 
     .hero-content {
         grid-template-columns: 1fr;
